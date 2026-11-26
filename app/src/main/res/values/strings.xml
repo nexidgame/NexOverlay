@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nex Overlay</string>
+    <string name="subtitle">Peramban melayang yang ringan</string>
+    <string name="url_label">URL default</string>
+    <string name="url_hint">contoh: google.com</string>
+    <string name="url_help">Halaman ini dibuka saat overlay dimulai.</string>
+    <string name="start">Mulai Overlay</string>
+    <string name="stop">Hentikan Overlay</string>
+    <string name="need_permission">Aktifkan izin tampil di atas aplikasi lain terlebih dahulu</string>
+    <string name="tip_title">Cara pakai</string>
+    <string name="tip_desc">• Tarik tepi atau sudut untuk mengubah ukuran, tampilan browser ikut menyesuaikan.\n• Seret bagian atas jendela untuk memindahkannya, walau bilah atas disembunyikan.\n• Gulir halaman dengan satu jari.\n• Ketuk untuk membuka tautan.</string>
+    <string name="notif_channel">Overlay aktif</string>
+    <string name="notif_text">Overlay sedang berjalan</string>
+    <string name="stop_action">Hentikan</string>
+    <string name="perm_title">Izin diperlukan</string>
+    <string name="perm_overlay_title">Tampil di atas aplikasi lain</string>
+    <string name="perm_overlay_desc">Mengizinkan Overlay melayang di mana saja</string>
+    <string name="perm_overlay_btn">Aktifkan</string>
+    <string name="perm_battery_title">Optimalisasi baterai</string>
+    <string name="perm_battery_desc">Gunakan opsi ini jika Overlay berhenti berjalan saat di latar belakang</string>
+    <string name="perm_battery_btn">Nonaktifkan</string>
+    <string name="perm_wait">Aktifkan izin yang diperlukan…</string>
+    <string name="bar_title">Tampilkan bilah atas</string>
+    <string name="bar_desc">Bilah biru muda untuk menggeser jendela. Matikan agar halaman memenuhi jendela; bagian atas tetap bisa diseret.</string>
+    <string name="round_title">Sudut membulat</string>
+    <string name="round_desc">Matikan untuk sudut kotak seperti biasa.</string>
+</resources>
